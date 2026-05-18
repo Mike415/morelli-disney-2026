@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disneyland Labor Day 2026 • Trip Guide</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    background: #f8f5f0;
+    color: #1a1a1a;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .container { max-width: 900px; margin: 0 auto; background: white; min-height: 100vh; }
+  
+  /* Header */
+  .hero {
+    background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #60a5fa 100%);
+    color: white;
+    padding: 3rem 2rem 2.5rem;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: "✨";
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    font-size: 2rem;
+    opacity: 0.3;
+    animation: sparkle 3s ease-in-out infinite;
+  }
+  .hero::after {
+    content: "🏰";
+    position: absolute;
+    bottom: 1rem;
+    right: 1rem;
+    font-size: 3rem;
+    opacity: 0.15;
+  }
+  @keyframes sparkle { 0%, 100% { transform: scale(1) rotate(0deg); } 50% { transform: scale(1.2) rotate(180deg); } }
+  .hero h1 {
+    font-family: Georgia, serif;
+    font-size: 2.5rem;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.2);
+  }
+  .hero .dates {
+    font-size: 1.1rem;
+    opacity: 0.95;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+  .hero .subtitle {
+    margin-top: 1rem;
+    font-size: 0.95rem;
+    opacity: 0.85;
+  }
+  
+  /* Party Bar */
+  .party-bar {
+    background: #fef3c7;
+    border-top: 3px solid #f59e0b;
+    border-bottom: 1px solid #fde68a;
+    padding: 1rem 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem 2rem;
+    align-items: center;
+    font-size: 0.9rem;
+  }
+  .party-label {
+    font-weight: 700;
+    color: #92400e;
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 0.05em;
+  }
+  .party-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
+  }
+  .person { display: inline-flex; align-items: center; gap: 0.35rem; }
+  .person .name { font-weight: 600; color: #78350f; }
+  .person .meta { font-size: 0.8rem; color: #92400e; }
+  .badge {
+    background: #1e3a8a;
+    color: white;
+    padding: 0.15rem 0.5rem;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 700;
+  }
+  
+  /* Nav */
+  .nav {
+    background: #1e40af;
+    padding: 0 2rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  .nav-inner {
+    display: flex;
+    gap: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .nav-inner::-webkit-scrollbar { display: none; }
+  .nav a {
+    color: rgba(255,255,255,0.85);
+    text-decoration: none;
+    padding: 1rem 1.25rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+    white-space: nowrap;
+    border-bottom: 3px solid transparent;
+    transition: all 0.2s;
+  }
+  .nav a:hover, .nav a.active {
+    color: white;
+    border-bottom-color: #fbbf24;
+    background: rgba(255,255,255,0.08);
+  }
+  
+  /* Content */
+  .content { padding: 2.5rem 2rem; }
+  .section { margin-bottom: 4rem; }
+  .section-title {
+    font-family: Georgia, serif;
+    font-size: 1.75rem;
+    color: #1e3a8a;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+  .section-subtitle {
+    color: #64748b;
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+  }
+  
+  /* Day Header */
+  .day-header {
+    background: linear-gradient(135deg, #1e3a8a, #3730a3);
+    color: white;
+    padding: 1.5rem 1.75rem;
+    border-radius: 16px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 4px 16px rgba(30,58,138,0.25);
+  }
+  .day-header h2 {
+    font-family: Georgia, serif;
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-bottom: 0.25rem;
+  }
+  .day-header .meta {
+    opacity: 0.9;
+    font-size: 0.95rem;
+  }
+  
+  /* Timeline */
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before {
+    content: "";
+    position: absolute;
+    left: 11px;
+    top: 8px;
+    bottom: 8px;
+    width: 2px;
+    background: linear-gradient(to bottom, #60a5fa, #93c5fd);
+  }
+  .time-block {
+    position: relative;
+    margin-bottom: 1.75rem;
+    padding-left: 1.5rem;
+  }
+  .time-block::before {
+    content: "";
+    position: absolute;
+    left: -2rem;
+    top: 6px;
+    width: 24px;
+    height: 24px;
+    background: white;
+    border: 3px solid #3b82f6;
+    border-radius: 50%;
+    box-shadow: 0 0 0 4px #dbeafe;
+  }
+  .time-block.break::before { border-color: #f59e0b; box-shadow: 0 0 0 4px #fef3c7; }
+  .time-block.split::before { border-color: #8b5cf6; box-shadow: 0 0 0 4px #ede9fe; }
+  .time-block.meal::before { border-color: #10b981; box-shadow: 0 0 0 4px #d1fae5; }
+  
+  .time {
+    display: inline-block;
+    background: #1e3a8a;
+    color: white;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    margin-bottom: 0.5rem;
+  }
+  .time-block.break .time { background: #d97706; }
+  .time-block.split .time { background: #7c3aed; }
+  .time-block.meal .time { background: #059669; }
+  
+  .card {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.25rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    transition: all 0.2s;
+    overflow: hidden;
+  }
+  .card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transform: translateY(-1px);
+  }
+  .card-image {
+    width: 100%;
+    height: 200px;
+    background: #f1f5f9;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    position: relative;
+  }
+  .card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .card-image .placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 3rem;
+    background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  }
+  .card-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-bottom: 0.75rem;
+  }
+  .icon {
+    flex-shrink: 0;
+    width: 48px;
+    height: 48px;
+    background: #f0f9ff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+  }
+  .card-title {
+    flex: 1;
+    font-weight: 700;
+    font-size: 1.05rem;
+    color: #0f172a;
+    line-height: 1.3;
+  }
+  .card-description {
+    font-size: 0.9rem;
+    color: #475569;
+    line-height: 1.5;
+    margin: 0.5rem 0 0.75rem;
+  }
+  .badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.5rem; }
+  .badge-pill {
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 0.25rem 0.6rem;
+    border-radius: 20px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .badge-ll { background: #dbeafe; color: #1e40af; }
+  .badge-height { background: #fee2e2; color: #991b1b; }
+  .badge-swap { background: #ede9fe; color: #6d28d9; }
+  .badge-noreq { background: #d1fae5; color: #065f46; }
+  .badge-land { background: #fef3c7; color: #92400e; }
+  
+  .card-tip {
+    background: #fffbeb;
+    border-left: 3px solid #f59e0b;
+    padding: 0.75rem 1rem;
+    border-radius: 0 8px 8px 0;
+    font-size: 0.9rem;
+    color: #78350f;
+    line-height: 1.5;
+    margin-top: 0.75rem;
+  }
+  .card-tip strong { color: #92400e; }
+  
+  .card-note {
+    font-size: 0.85rem;
+    color: #64748b;
+    margin-top: 0.5rem;
+    font-style: italic;
+  }
+  
+  /* Packing Grid */
+  .packing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .packing-category {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+  .packing-category h4 {
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #475569;
+    margin-bottom: 0.75rem;
+    font-weight: 700;
+  }
+  .packing-list {
+    list-style: none;
+    font-size: 0.9rem;
+  }
+  .packing-list li {
+    padding: 0.35rem 0;
+    color: #334155;
+    display: flex;
+    gap: 0.5rem;
+  }
+  .packing-list li::before {
+    content: "□";
+    color: #94a3b8;
+    font-size: 1.1rem;
+    line-height: 1;
+  }
+  
+  /* Tips */
+  .tips-grid {
+    display: grid;
+    gap: 1rem;
+  }
+  .tip-card {
+    background: linear-gradient(135deg, #fefce8 0%, #fffbeb 100%);
+    border: 1px solid #fde68a;
+    border-radius: 12px;
+    padding: 1.25rem;
+  }
+  .tip-title {
+    font-weight: 700;
+    color: #78350f;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  .tip-body {
+    font-size: 0.9rem;
+    color: #92400e;
+    line-height: 1.6;
+  }
+  
+  /* Footer */
+  .footer {
+    background: #0f172a;
+    color: #94a3b8;
+    padding: 2rem;
+    text-align: center;
+    font-size: 0.85rem;
+  }
+  .footer strong { color: #e2e8f0; }
+  
+  /* Mobile */
+  @media (max-width: 640px) {
+    .hero h1 { font-size: 2rem; }
+    .content { padding: 1.5rem 1rem; }
+    .day-header { padding: 1.25rem; }
+    .timeline { padding-left: 1.5rem; }
+    .time-block { padding-left: 1rem; }
+    .card-header { flex-direction: column; gap: 0.75rem; }
+  }
+  
+  /* Print */
+  @media print {
+    .nav { display: none; }
+    .hero { background: white; color: black; }
+    .card { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <header class="hero">
+    <h1>Disneyland Labor Day Adventure</h1>
+    <div class="dates">September 4–7, 2026 • Anaheim, California</div>
+    <div class="subtitle">A magical long weekend with the whole crew</div>
+  </header>
+
+  <div class="party-bar">
+    <div class="party-label">Traveling with:</div>
+    <div class="party-list">
+      <div class="person"><span class="name">6 Adults</span><span class="meta">including Mike & Caitlin</span></div>
+      <div class="person"><span class="name">Jordan</span><span class="meta">4y • 40"</span><span class="badge">✨</span></div>
+      <div class="person"><span class="name">Ellie</span><span class="meta">4y • 40"</span><span class="badge">✨</span></div>
+      <div class="person"><span class="name">Emma</span><span class="meta">1.5y • 31"</span><span class="badge">✨</span></div>
+      <div class="person"><span class="name">Connor</span><span class="meta">2y • 36"</span><span class="badge">✨</span></div>
+    </div>
+  </div>
+
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#day1" class="active">Day 1: Disneyland</a>
+      <a href="#day2">Day 2: California Adventure</a>
+      <a href="#packing">Packing List</a>
+      <a href="#tips">Pro Tips</a>
+    </div>
+  </nav>
+
+  <main class="content">
+
+    <!-- DAY 1 -->
+    <section id="day1" class="section">
+      <div class="day-header">
+        <h2>🏰 Day 1: Disneyland Park</h2>
+        <div class="meta">Friday, September 4 • Rope drop to fireworks • Classic magic for the whole family</div>
+      </div>
+      
+      <div class="timeline">
+        <div class="time-block travel">
+          <div class="time">7:00–7:30 AM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">📱</div>
+              <div>
+                <div class="card-title">Book Lightning Lane from hotel</div>
+                <div class="badges"><span class="badge-pill badge-ll">Lightning Lane Strategy</span></div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Pro move:</strong> Open the app at 7 AM sharp. Book Peter Pan's Flight first for Multi Pass. Consider Rise of the Resistance Single Pass ($20-25).</div>
+          </div>
+        </div>
+
+        <div class="time-block travel">
+          <div class="time">7:15–7:45 AM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🚪</div>
+              <div>
+                <div class="card-title">Arrive at gates — rope drop position</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Early bird:</strong> Gates open ~30 min before park opening. Get in line early. Stroller through security takes extra time.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">8:00–8:45 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🚂</div></div>
+            <div class="card-header">
+              <div class="icon">🚂</div>
+              <div>
+                <div class="card-title">Rope Drop: Mickey & Minnie's Runaway Railway</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Toontown</span></div>
+              </div>
+            </div>
+            <div class="card-description">A whimsical trackless dark ride through a zany cartoon world with Mickey and friends. No height requirement, perfect for the whole family. Features fun visual gags and surprises around every corner.</div>
+            <div class="card-tip"><strong>Go straight to Toontown!</strong> No height requirement—whole family rides! Typically 50+ min wait later.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">8:45–9:30 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🎢</div></div>
+            <div class="card-header">
+              <div class="icon">🎢</div>
+              <div>
+                <div class="card-title">Toontown play + Gadget's Go Coaster</div>
+                <div class="badges"><span class="badge-pill badge-height">35" Min</span><span class="badge-pill badge-swap">Rider Swap</span><span class="badge-pill badge-land">Toontown</span></div>
+              </div>
+            </div>
+            <div class="card-description">A pint-sized roller coaster perfect for first-timers. Gentle dips and turns through Gadget's house. Kids can explore interactive play areas in Toontown while waiting.</div>
+            <div class="card-tip"><strong>Perfect for littles:</strong> Let kids explore Toontown. Gadget's Coaster is 35"—Jordan, Ellie & Connor can ride! Rider Swap for Emma.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">9:30–9:45 AM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">📸</div>
+              <div>
+                <div class="card-title">Meet Mickey at his house</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Toontown</span></div>
+              </div>
+            </div>
+            <div class="card-description">Walk through Mickey's whimsical house and meet the mouse himself! Great photo opportunities and autograph moments.</div>
+            <div class="card-tip"><strong>Autograph books ready!</strong> Line is shorter before 10 AM.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">9:45–10:15 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🌍</div></div>
+            <div class="card-header">
+              <div class="icon">🌍</div>
+              <div>
+                <div class="card-title">it's a small world</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Fantasyland</span></div>
+              </div>
+            </div>
+            <div class="card-description">Classic gentle boat ride through scenes of children from around the world singing the iconic song. Air-conditioned and relaxing—perfect mid-morning break.</div>
+            <div class="card-tip"><strong>Walk from Toontown to Fantasyland.</strong> No height req. Air conditioned and relaxing.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">10:15–10:35 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🐘</div></div>
+            <div class="card-header">
+              <div class="icon">🐘</div>
+              <div>
+                <div class="card-title">Dumbo the Flying Elephant</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Fantasyland</span></div>
+              </div>
+            </div>
+            <div class="card-description">Kids control how high their elephant flies on this iconic spinning ride. The interactive queue has a play area to burn off energy.</div>
+            <div class="card-tip"><strong>Kids control how high they fly.</strong> Quick line in the morning.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">10:35–10:55 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🧚</div></div>
+            <div class="card-header">
+              <div class="icon">🧚</div>
+              <div>
+                <div class="card-title">Peter Pan's Flight (Lightning Lane)</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Fantasyland</span></div>
+              </div>
+            </div>
+            <div class="card-description">Fly over London in a pirate ship! This beloved dark ride has you soaring above glowing city scenes. Always one of the longest waits—LL is essential.</div>
+            <div class="card-tip"><strong>USE YOUR LL HERE.</strong> Standby is 45-60 min all day. This ride is worth the LL.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">10:55–11:15 AM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🎠</div>
+              <div>
+                <div class="card-title">King Arthur Carrousel + Mad Tea Party</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Fantasyland</span></div>
+              </div>
+            </div>
+            <div class="card-description">Classic carousel with beautifully painted horses, plus spinning teacups you control. Perfect for photos and giggles.</div>
+            <div class="card-tip"><strong>Quick rides with short waits.</strong> Fun photo ops on the teacups!</div>
+          </div>
+        </div>
+
+        <div class="time-block meal">
+          <div class="time">11:15 AM–12:00 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🍔</div>
+              <div>
+                <div class="card-title">Lunch: Galactic Grill or Hungry Bear</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Mobile order 30 min before!</strong> Mac & cheese, chicken tenders for kids. Hungry Bear has shaded seating by the river.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">12:00–12:30 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🔫</div></div>
+            <div class="card-header">
+              <div class="icon">🔫</div>
+              <div>
+                <div class="card-title">Buzz Lightyear Astro Blasters</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Tomorrowland</span></div>
+              </div>
+            </div>
+            <div class="card-description">Interactive laser shooting game in space! Spin your vehicle and blast targets for points. Kids love the competition and the scoreboard at the end.</div>
+            <div class="card-tip"><strong>Interactive laser shooting—kids love the competition!</strong> No height req.</div>
+          </div>
+        </div>
+
+        <div class="time-block break">
+          <div class="time">12:30–3:30 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">☀️</div>
+              <div>
+                <div class="card-title">MIDDAY BREAK — Hotel nap/pool</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>THIS IS THE KEY TO SURVIVING!</strong> Go back to hotel. Naps for Connor/Emma. Pool time for older kids. Adults rest. Everyone recharges for the evening push.</div>
+          </div>
+        </div>
+
+        <div class="time-block travel">
+          <div class="time">3:30–4:00 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🍦</div>
+              <div>
+                <div class="card-title">Return to park — snack up</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Grab a Dole Whip at Adventureland or churros on Main Street.</strong> Re-apply sunscreen!</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">4:00–4:30 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">☠️</div></div>
+            <div class="card-header">
+              <div class="icon">☠️</div>
+              <div>
+                <div class="card-title">Pirates of the Caribbean</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">New Orleans Square</span></div>
+              </div>
+            </div>
+            <div class="card-description">Classic boat ride through pirate scenes with cannon fire and a small drop in the dark. The air conditioning and relaxed pace make it perfect after your break.</div>
+            <div class="card-tip"><strong>Cool, dark, and relaxing after the break.</strong> No height req. Boats might splash slightly.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">4:30–5:00 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">👻</div></div>
+            <div class="card-header">
+              <div class="icon">👻</div>
+              <div>
+                <div class="card-title">Haunted Mansion</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">New Orleans Square</span></div>
+              </div>
+            </div>
+            <div class="card-description">Spooky but not scary—999 happy haunts in this classic dark ride. The stretching room and ghostly effects delight kids and adults. Most 3-4 year olds love it!</div>
+            <div class="card-tip"><strong>Classic ride.</strong> Brief stretching room may spook littlest ones but most 3-4 yr olds are fine.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">5:00–5:30 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🌴</div></div>
+            <div class="card-header">
+              <div class="icon">🌴</div>
+              <div>
+                <div class="card-title">Jungle Cruise (Lightning Lane)</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Adventureland</span></div>
+              </div>
+            </div>
+            <div class="card-description">Hilarious boat tour with punny skipper jokes through jungle scenes with animatronic animals. The humor works for all ages and the boat is relaxing.</div>
+            <div class="card-tip"><strong>Use LL if you booked it.</strong> Hilarious skipper jokes. Whole family ride.</div>
+          </div>
+        </div>
+
+        <div class="time-block split">
+          <div class="time">5:30–5:45 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🔀</div>
+              <div>
+                <div class="card-title">SPLIT: Thrill group → Indiana Jones</div>
+                <div class="badges"><span class="badge-pill badge-height">46" Min</span><span class="badge-pill badge-swap">Rider Swap</span><span class="badge-pill badge-land">Adventureland</span></div>
+              </div>
+            </div>
+            <div class="card-description">Intense jeep ride through a cursed temple with sharp turns and drops. Very bumpy! This is adults-only while the kid group does Winnie the Pooh.</div>
+            <div class="card-tip"><strong>Thrill group does Indiana Jones (46" req, Rider Swap available).</strong> Kid group continues to Winnie the Pooh.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">5:30–6:00 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🍯</div></div>
+            <div class="card-header">
+              <div class="icon">🍯</div>
+              <div>
+                <div class="card-title">Many Adventures of Winnie the Pooh</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Critter Country</span></div>
+              </div>
+            </div>
+            <div class="card-description">Sweet, gentle ride through the Hundred Acre Wood in honey pot vehicles. Bounces through fun scenes from the stories. Perfect for all 4 kids. Nearby Pooh Corner has treats.</div>
+            <div class="card-tip"><strong>Kid group:</strong> sweet, gentle ride perfect for all 4 kids. Nearby Pooh corner has treats.</div>
+          </div>
+        </div>
+
+        <div class="time-block meal">
+          <div class="time">6:00–6:45 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🍽️</div>
+              <div>
+                <div class="card-title">Dinner: Rancho del Zocalo or Plaza Inn</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Mobile order!</strong> Plaza Inn has amazing fried chicken. Rancho has good kids meals + shaded patio.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">6:45–7:15 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🐠</div></div>
+            <div class="card-header">
+              <div class="icon">🐠</div>
+              <div>
+                <div class="card-title">Finding Nemo Submarine Voyage</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Tomorrowland</span></div>
+              </div>
+            </div>
+            <div class="card-description">Climb into a submarine and view Nemo's world through portholes with animated characters projected onto real coral reef scenes. The enclosed space can feel tight but the underwater views are magical.</div>
+            <div class="card-tip"><strong>Cooler evening = shorter line.</strong> Enclosed space may bother some kids. Beautiful underwater scenes.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">7:15–7:45 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🎆</div>
+              <div>
+                <div class="card-title">Claim fireworks/Fantasmic! spot</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Fantasmic! is at Rivers of America.</strong> Wondrous Journeys fireworks from Main Street. Pick one! Bring blanket for kids to sit on.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">8:00–9:00 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">✨</div></div>
+            <div class="card-header">
+              <div class="icon">✨</div>
+              <div>
+                <div class="card-title">Fantasmic! or Wondrous Journeys</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span></div>
+              </div>
+            </div>
+            <div class="card-description">Spectacular nighttime shows! Fantasmic! features Mickey battling villains with water screens and pyrotechnics. Wondrous Journeys is the fireworks spectacular. Magical ending to Day 1.</div>
+            <div class="card-tip"><strong>Magical ending to Day 1.</strong> If kids are fading, watch fireworks from a distance and head out early to beat the crowd.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- DAY 2 -->
+    <section id="day2" class="section">
+      <div class="day-header">
+        <h2>🎡 Day 2: Disney California Adventure</h2>
+        <div class="meta">Saturday, September 5 • Cars Land rope drop • Pixar fun for everyone</div>
+      </div>
+      
+      <div class="timeline">
+        <div class="time-block travel">
+          <div class="time">7:00–7:30 AM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">📱</div>
+              <div>
+                <div class="card-title">Book Lightning Lane from hotel</div>
+                <div class="badges"><span class="badge-pill badge-ll">Lightning Lane Strategy</span></div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Pro move:</strong> Book Toy Story Midway Mania first for Multi Pass. Consider Radiator Springs Racers Single Pass ($20-25).</div>
+          </div>
+        </div>
+
+        <div class="time-block travel">
+          <div class="time">7:15–7:45 AM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🚪</div>
+              <div>
+                <div class="card-title">Arrive at DCA gates — rope drop position</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Same strategy:</strong> early arrival. DCA crowd builds fast on holiday weekends.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">8:00–8:45 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🏎️</div></div>
+            <div class="card-header">
+              <div class="icon">🏎️</div>
+              <div>
+                <div class="card-title">Rope Drop: Radiator Springs Racers</div>
+                <div class="badges"><span class="badge-pill badge-ll">Single Pass</span><span class="badge-pill badge-height">40" Min</span><span class="badge-pill badge-swap">Rider Swap</span><span class="badge-pill badge-land">Cars Land</span></div>
+              </div>
+            </div>
+            <div class="card-description">The crown jewel of DCA! Race through Ornament Valley in a life-size Cars character. Starts as a scenic tour then becomes a thrilling race. Absolutely do not miss—worth the rope drop sprint.</div>
+            <div class="card-tip"><strong>Go STRAIGHT to Cars Land.</strong> This ride hits 60-90 min wait by 9 AM. 40" height req—Jordan & Ellie may ride! Rider Swap for Connor & Emma.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">8:45–9:15 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🚜</div></div>
+            <div class="card-header">
+              <div class="icon">🚜</div>
+              <div>
+                <div class="card-title">Mater's Junkyard Jamboree + Luigi's</div>
+                <div class="badges"><span class="badge-pill badge-height">32" Min</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Cars Land</span></div>
+              </div>
+            </div>
+            <div class="card-description">Whimsical spinning tractors to country music, and dancing Italian cars. Both are gentle, fun, and perfect for all ages. Take photos with the Cars characters!</div>
+            <div class="card-tip"><strong>Stay in Cars Land—both rides are fun for all ages.</strong> Luigi's is 32" (everyone rides!). Take photos with the Cars characters.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">9:15–10:00 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🕷️</div></div>
+            <div class="card-header">
+              <div class="icon">🕷️</div>
+              <div>
+                <div class="card-title">WEB SLINGERS: Spider-Man Adventure</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Avengers Campus</span></div>
+              </div>
+            </div>
+            <div class="card-description">Interactive web-slinging adventure where you shoot virtual webs at Spider-Bots. Wave your arms to sling webs—kids love the physical interaction! Walk through Avengers Campus for character sightings.</div>
+            <div class="card-tip"><strong>No height req!</strong> Interactive web shooting. Walk through Avengers Campus for character sightings.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">10:00–10:15 AM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">📸</div>
+              <div>
+                <div class="card-title">Meet Spider-Man / Avengers</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Avengers Campus</span></div>
+              </div>
+            </div>
+            <div class="card-description">Characters roam Avengers Campus. Spider-Man sometimes does acrobatics on the building!</div>
+            <div class="card-tip"><strong>Characters roam Avengers Campus.</strong> Spider-Man sometimes does acrobatics on the building!</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">10:15–10:45 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">👹</div></div>
+            <div class="card-header">
+              <div class="icon">👹</div>
+              <div>
+                <div class="card-title">Monsters, Inc. Mike & Sulley</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Hollywood Land</span></div>
+              </div>
+            </div>
+            <div class="card-description">Dark ride through Monstropolis with Mike and Sulley. Gentle movements, fun animatronics, and lots of laughs. Great for all kids. Short wait in the morning.</div>
+            <div class="card-tip"><strong>Gentle dark ride.</strong> Great for all kids. Short wait in the morning.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">10:45–11:15 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🎯</div></div>
+            <div class="card-header">
+              <div class="icon">🎯</div>
+              <div>
+                <div class="card-title">Toy Story Midway Mania! (Lightning Lane)</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Pixar Pier</span></div>
+              </div>
+            </div>
+            <div class="card-description">3D shooting gallery through carnival games hosted by Toy Story characters. Wear 3D glasses and pull the string to shoot. Everyone loves the competition and high scores!</div>
+            <div class="card-tip"><strong>USE YOUR LL.</strong> 3D shooting gallery everyone loves. Compete for high scores!</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">11:15–11:45 AM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🧜</div></div>
+            <div class="card-header">
+              <div class="icon">🧜</div>
+              <div>
+                <div class="card-title">Little Mermaid - Ariel's Undersea Adventure</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Paradise Gardens</span></div>
+              </div>
+            </div>
+            <div class="card-description">Gentle dark ride through Ariel's story with beautiful animatronics and music. Nice cool-down in the AC. Perfect for princess-loving kids.</div>
+            <div class="card-tip"><strong>Gentle ride for the littles.</strong> Nice cool-down in the AC.</div>
+          </div>
+        </div>
+
+        <div class="time-block meal">
+          <div class="time">11:45 AM–12:30 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🥖</div>
+              <div>
+                <div class="card-title">Lunch: Pacific Wharf Cafe or Cocina Cucamonga</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Mobile order!</strong> Bread bowls at Pacific Wharf are legendary. Kids meals with grilled cheese or mac & cheese.</div>
+          </div>
+        </div>
+
+        <div class="time-block break">
+          <div class="time">12:30–3:30 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">☀️</div>
+              <div>
+                <div class="card-title">MIDDAY BREAK — Hotel nap/pool</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Same as Day 1. Mandatory rest.</strong> The afternoon/evening is your best time for shorter lines.</div>
+          </div>
+        </div>
+
+        <div class="time-block travel">
+          <div class="time">3:30–4:00 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🍦</div>
+              <div>
+                <div class="card-title">Return to DCA — ice cream stop</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Ghirardelli Ice Cream on Buena Vista Street.</strong> Or Clarabelle's for a cone.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">4:00–4:30 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">😊</div></div>
+            <div class="card-header">
+              <div class="icon">😊</div>
+              <div>
+                <div class="card-title">Inside Out Emotional Whirlwind</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Paradise Gardens</span></div>
+              </div>
+            </div>
+            <div class="card-description">Gentle spinner ride featuring the emotions from Inside Out. Each memory orb vehicle spins slowly with great views of Pixar Pier. Perfect for all kids.</div>
+            <div class="card-tip"><strong>Gentle spinner perfect for all kids.</strong> Then Golden Zephyr if it's running.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">4:30–5:00 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">✈️</div></div>
+            <div class="card-header">
+              <div class="icon">✈️</div>
+              <div>
+                <div class="card-title">Soarin' Around the World (Lightning Lane)</div>
+                <div class="badges"><span class="badge-pill badge-ll">Multi Pass LL</span><span class="badge-pill badge-height">40" Min</span><span class="badge-pill badge-swap">Rider Swap</span><span class="badge-pill badge-land">Grizzly Peak</span></div>
+              </div>
+            </div>
+            <div class="card-description">Breathtaking hang-gliding simulator with scents and wind effects as you soar over world landmarks. One of Disney's best experiences. Jordan & Ellie may ride! Rider Swap for Connor & Emma.</div>
+            <div class="card-tip"><strong>Use LL! 40" req—Jordan & Ellie may ride!</strong> Rider Swap for Connor & Emma. Amazing hang glider simulation.</div>
+          </div>
+        </div>
+
+        <div class="time-block split">
+          <div class="time">5:00–5:30 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🔀</div>
+              <div>
+                <div class="card-title">SPLIT: Thrill group → Guardians/Incredicoaster</div>
+                <div class="badges"><span class="badge-pill badge-height">40" & 48" Min</span><span class="badge-pill badge-swap">Rider Swap</span></div>
+              </div>
+            </div>
+            <div class="card-description">Guardians is a thrilling drop tower with great music. Incredicoaster is a high-speed launch coaster with loops. Both are for thrill seekers only!</div>
+            <div class="card-tip"><strong>Thrill group:</strong> Guardians (40") and Incredicoaster (48"). Kid group: Pixar Pal-A-Round or replay favorites.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">5:00–5:30 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">🎡</div></div>
+            <div class="card-header">
+              <div class="icon">🎡</div>
+              <div>
+                <div class="card-title">Pixar Pal-A-Round + Games (Kid Group)</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Pixar Pier</span></div>
+              </div>
+            </div>
+            <div class="card-description">Ferris wheel with swinging and non-swinging gondolas (choose non-swinging with young kids!). Play the boardwalk games on Pixar Pier for prizes.</div>
+            <div class="card-tip"><strong>Kid group:</strong> Non-swinging gondola recommended with young kids. Play the boardwalk games on Pixar Pier!</div>
+          </div>
+        </div>
+
+        <div class="time-block meal">
+          <div class="time">5:30–6:15 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🌭</div>
+              <div>
+                <div class="card-title">Dinner: Award Wieners or Lamplight Lounge</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Award Wieners for quick bites.</strong> Lamplight Lounge for a sit-down with a view of Pixar Pier (reservation recommended).</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">6:15–6:45 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🌅</div>
+              <div>
+                <div class="card-title">Re-ride favorites or explore</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Cars Land is magical at sunset with the neon lights.</strong> Luigi's and Mater's have shorter evening waits.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">6:45–7:30 PM</div>
+          <div class="card">
+            <div class="card-header">
+              <div class="icon">🎆</div>
+              <div>
+                <div class="card-title">Claim World of Color spot</div>
+              </div>
+            </div>
+            <div class="card-tip"><strong>Get your spot 45 min early for the best view.</strong> Standing area fills fast on Labor Day. Kids can sit on shoulders.</div>
+          </div>
+        </div>
+
+        <div class="time-block">
+          <div class="time">7:30–8:30 PM</div>
+          <div class="card">
+            <div class="card-image"><div class="placeholder">💦</div></div>
+            <div class="card-header">
+              <div class="icon">💦</div>
+              <div>
+                <div class="card-title">World of Color</div>
+                <div class="badges"><span class="badge-pill badge-noreq">All Ages</span><span class="badge-pill badge-land">Paradise Gardens</span></div>
+              </div>
+            </div>
+            <div class="card-description">Spectacular nighttime water and light show with fountains, projections, and music. Front rows get misted—dress accordingly! Perfect end to the trip.</div>
+            <div class="card-tip"><strong>Spectacular water/light show.</strong> Perfect end to the trip. Front rows get misted—dress accordingly!</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PACKING -->
+    <section id="packing" class="section">
+      <h2 class="section-title">🎒 Packing Checklist</h2>
+      <p class="section-subtitle">Everything you need for 2 days at the parks with 4 little ones</p>
+      
+      <div class="packing-grid">
+        <div class="packing-category">
+          <h4>Essentials</h4>
+          <ul class="packing-list">
+            <li>Disneyland tickets / confirmation</li>
+            <li>Phone charger / portable battery pack</li>
+            <li>Sunscreen SPF 50+</li>
+            <li>Comfortable walking shoes (broken in!)</li>
+            <li>Hats / sun protection</li>
+            <li>Water bottles (refill at water fountains)</li>
+            <li>Rain ponchos (just in case)</li>
+            <li>Cash + credit cards</li>
+          </ul>
+        </div>
+        <div class="packing-category">
+          <h4>Kids Gear</h4>
+          <ul class="packing-list">
+            <li>Double stroller for Connor + Emma</li>
+            <li>Single stroller for Jordan or Ellie</li>
+            <li>Stroller rain cover</li>
+            <li>Diapers + wipes for Connor</li>
+            <li>Change of clothes for each kid</li>
+            <li>Autograph book + thick Sharpie</li>
+            <li>Small blankets for stroller naps</li>
+            <li>Kid-friendly headphones (noise)</li>
+            <li>Glow sticks / necklaces for night</li>
+          </ul>
+        </div>
+        <div class="packing-category">
+          <h4>Snacks</h4>
+          <ul class="packing-list">
+            <li>Goldfish crackers / animal crackers</li>
+            <li>Fruit pouches / applesauce squeezers</li>
+            <li>Granola bars</li>
+            <li>Fruit snacks</li>
+            <li>Juice boxes / sippy cups</li>
+            <li>Ziploc bags for leftover snacks</li>
+          </ul>
+        </div>
+        <div class="packing-category">
+          <h4>Comfort</h4>
+          <ul class="packing-list">
+            <li>Small first aid kit (bandaids, Tylenol)</li>
+            <li>Hand sanitizer</li>
+            <li>Wet wipes (big pack)</li>
+            <li>Cooling towels (Labor Day heat)</li>
+            <li>Sunglasses for everyone</li>
+            <li>Light jacket for evening (AC in rides)</li>
+            <li>Ziplock for phones on water rides</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIPS -->
+    <section id="tips" class="section">
+      <h2 class="section-title">💡 Pro Tips</h2>
+      <p class="section-subtitle">26 things to know before you go</p>
+      
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-title">📱 Download the Disneyland app</div>
+          <div class="tip-body">Check wait times, order food, book Lightning Lane, find characters, check show times—all from the app. Make sure everyone has it.</div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title">☀️ Midday break is NON-NEGOTIABLE</div>
+          <div class="tip-body">Leave the park 12:30-3:30 PM. Go back to hotel for naps/pool. Kids (and adults) will last until 9-10 PM. Skip this and everyone melts by 5 PM.</div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title">🎫 Rider Swap is your secret weapon</div>
+          <div class="tip-body">One group rides while the other waits with kids. Then swap—the second group skips the line. Works on ALL height-restricted rides. Ask the cast member at the entrance.</div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title">⚡ Buy Lightning Lane Multi Pass</div>
+          <div class="tip-body">At $32/person/day, it's worth it for Labor Day crowds. Book your first selection at 7 AM from the app.</div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title">🌅 Arrive 30-45 min before opening</div>
+          <div class="tip-body">Gates open before official park opening. Be at the gate by 7:15 AM to be among the first inside. Head straight to your priority ride.</div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-title">🍔 Mobile Order everything</div>
+          <div class="tip-body">Use the Disneyland app to mobile order food 30-60 min before you want to eat. Walk up, tap "I'm here," and pick up with zero wait.</div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p><strong>Disneyland Labor Day 2026</strong> • Made with ✨ for the whole crew</p>
+    <p>Labor Day weekend • September 4–7 • 6 adults, 4 kids</p>
+  </footer>
+
+</div>
+</body>
+</html>
